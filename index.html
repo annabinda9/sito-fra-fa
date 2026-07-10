@@ -17,14 +17,19 @@
 <header class="site-header">
   <div class="wrap header-row">
     <a href="#top" class="brand"><img src="immagini/logo-frafa.jpg" alt="FRA.FA — Restauro & Conservazione" class="brand-logo"></a>
-    <nav class="main-nav">
+    <nav class="main-nav" id="main-nav">
       <a href="#chi-siamo">Storia</a>
       <a href="#interventi">Interventi</a>
       <a href="#cantiere">In cantiere</a>
       <a href="#certificazione">Certificazione</a>
       <a href="#contatti">Contatti</a>
     </nav>
-    <a href="#contatti" class="btn btn-small">Richiedi preventivo</a>
+    <div class="header-actions">
+      <a href="#contatti" class="btn btn-small">Richiedi preventivo</a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Apri menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </div>
 </header>
 
@@ -220,16 +225,14 @@
       <div class="social-feeds">
         <div class="social-feed">
           <p class="eyebrow">Ultimi post — Instagram</p>
-          <div class="social-feed-embed" id="instagram-feed">
-            <!-- Sostituire WIDGET_ID con l'ID del widget SnapWidget collegato a @fra.farec -->
-            <iframe src="https://snapwidget.com/embed/1126791" class="snapwidget-widget" allowtransparency="true" frameborder="0" scrolling="no" style="border:none; overflow:hidden; width:100%; height:400px;" title="Ultimi post Instagram di @fra.farec"></iframe>
+          <div class="social-feed-embed" id="instagram-feed" data-blocked>
+            <iframe data-src="https://snapwidget.com/embed/1126791" class="snapwidget-widget" allowtransparency="true" frameborder="0" scrolling="no" style="border:none; overflow:hidden; width:100%; height:400px;" title="Ultimi post Instagram di @fra.farec"></iframe>
           </div>
         </div>
         <div class="social-feed">
           <p class="eyebrow">Ultimi post — Facebook</p>
-          <div class="social-feed-embed" id="facebook-feed">
+          <div class="social-feed-embed" id="facebook-feed" data-blocked>
             <div id="fb-root"></div>
-            <!-- Sostituire data-href con l'URL della pagina Facebook di FRA.FA -->
             <div class="fb-page" data-href="https://www.facebook.com/fra.fasrls/" data-tabs="timeline" data-width="500" data-height="400" data-small-header="true" data-adapt-container-width="true" data-hide-cover="false" data-show-facepile="false"></div>
           </div>
         </div>
@@ -334,6 +337,7 @@
 
           <button type="submit" class="btn btn-primary">Invia richiesta</button>
           <p class="form-note" id="form-note" aria-live="polite"></p>
+          <p class="form-privacy-note">Inviando il modulo accetti il trattamento dei tuoi dati secondo la <a href="privacy-policy.html">Privacy Policy</a>.</p>
         </form>
       </div>
     </div>
@@ -343,7 +347,8 @@
 
 <footer class="site-footer">
   <div class="wrap footer-row">
-    <p>© <span id="year"></span> FRA.FA SRLS — dal 1974 — Via Vignasse 8, San Lorenzo al Mare (IM) — P.IVA 01711600088</p>
+    <p>©️ <span id="year"></span> FRA.FA SRLS — dal 1974 — Via Vignasse 8, San Lorenzo al Mare (IM) — P.IVA 01711600088</p>
+    <p class="footer-legal-links"><a href="privacy-policy.html">Privacy Policy</a> · <a href="cookie-policy.html">Cookie Policy</a></p>
   </div>
 </footer>
 
@@ -351,8 +356,8 @@
   <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M17.6 6.3A8.9 8.9 0 0 0 12 4a8.96 8.96 0 0 0-7.8 13.5L3 21l3.6-1.2A9 9 0 0 0 12 21a9 9 0 0 0 5.6-14.7ZM12 19.3a7.4 7.4 0 0 1-3.8-1l-.3-.2-2.8.9.9-2.7-.2-.3A7.4 7.4 0 1 1 19.4 12 7.4 7.4 0 0 1 12 19.3Zm4-5.5c-.2-.1-1.3-.6-1.5-.7s-.4-.1-.5.1-.5.7-.7.8-.3.2-.5.1a6 6 0 0 1-1.8-1.1 6.6 6.6 0 0 1-1.2-1.5c-.1-.2 0-.4.1-.5l.3-.4c.1-.1.2-.2.2-.4a.5.5 0 0 0 0-.4c-.1-.1-.5-1.2-.7-1.6s-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.7 2.7 0 0 0-.8 2 4.7 4.7 0 0 0 1 2.5 10.6 10.6 0 0 0 4.1 3.6c.6.2 1 .4 1.4.5a3.4 3.4 0 0 0 1.5.1 2.5 2.5 0 0 0 1.6-1.1 2 2 0 0 0 .1-1.1c-.1-.1-.2-.2-.4-.3Z"/></svg>
 </a>
 
-<script async defer crossorigin="anonymous" src="https://connect.facebook.net/it_IT/sdk.js#xfbml=1&version=v19.0"></script>
 <script src="js/script.js"></script>
+<script src="js/nav-toggle.js"></script>
 <script src="/cookie-banner.js"></script>
 </body>
 </html>
