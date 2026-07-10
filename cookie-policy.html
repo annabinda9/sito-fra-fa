@@ -53,6 +53,23 @@
     color: #666;
     font-size: 0.9rem;
   }
+  .consent-reset {
+    margin-top: 1em;
+    padding: 16px;
+    background: #f4f2ee;
+    border: 1px solid #e5e5e5;
+  }
+  .consent-reset button {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 0.9rem;
+    padding: 10px 18px;
+    background: #1a1a1a;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    margin-top: 8px;
+  }
+  .consent-reset button:hover { background: #333; }
 </style>
 </head>
 <body>
@@ -101,6 +118,15 @@ I cookie sono piccoli file di testo che i siti visitati inviano al terminale del
   <td>No (attivato solo al click, reindirizza fuori dal sito)</td>
 </tr>
 </table>
+
+<h2>Come funziona il banner sul sito</h2>
+<p>
+Alla prima visita, il sito mostra un banner che chiede se accettare o rifiutare i cookie di terze parti. I widget Instagram e Facebook restano bloccati (non vengono caricati) finché non si sceglie "Accetta tutti"; scegliendo "Rifiuta" viene mostrato un messaggio al posto del contenuto social, con un link a questa pagina. La scelta viene ricordata sul dispositivo utilizzato.
+</p>
+<div class="consent-reset">
+  <p style="margin:0;">Vuoi cambiare la scelta fatta in precedenza?</p>
+  <button type="button" onclick="localStorage.removeItem('frafa_cookie_consent'); alert('Preferenze cancellate. Torna alla home per scegliere di nuovo.'); ">Reimposta preferenze cookie</button>
+</div>
 
 <h2>Google Analytics</h2>
 <p>
